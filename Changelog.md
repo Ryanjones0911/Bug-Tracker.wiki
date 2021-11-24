@@ -11,7 +11,7 @@ test with these files as well as keeps them all in one place to remove clutter f
 
 ***
 
- EDIT:: As far as I can tell this has now been fixed. File creation uses relative path finding and should now work on any machine in theory. Next task is to ensure creation of 
+ As far as I can tell this has now been fixed. File creation uses relative path finding and should now work on any machine in theory. Next task is to ensure creation of 
  directory UserProfiles if it is not already present. Given the long term plan to move this data onto a database, the fact that this work is all largely a waste of time has not 
  been lost on me. Consider it a proof of concept, and if it works then it'll be moved to a DB.
 
