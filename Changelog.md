@@ -9,8 +9,9 @@ the world.
 User created files (now named after the user and stored as user's name .txt) are now saved to sub directory named User Profiles. This is intended to make it easier to 
 test with these files as well as keeps them all in one place to remove clutter from main project directory. As currently shown this will not actually work across devices, but it does get the idea down until I figure out how to reference the path relatively vs as an absolute. Probably should have waited and just committed the relative solution, but ¯\_(ツ)_/¯  
  EDIT:: As far as I can tell this has now been fixed. File creation uses relative path finding and should now work on any machine in theory. Next task is to ensure creation of 
- directory UserProfiles if it is not already present. Given the long term plan to move this data onto a databse, the fact that this work is all largely a waste of time has not 
+ directory UserProfiles if it is not already present. Given the long term plan to move this data onto a database, the fact that this work is all largely a waste of time has not 
  been lost on me. Consider it a proof of concept, and if it works then it'll be moved to a DB.
 
 # 11/24/21
-If folder "User Profiles" does not exist, the program will now create it automatically
+If folder "User Profiles" does not exist, the program will now create it automatically. 
+At this point the filesystem seems to be doing everything it needs to. Next up is to create an actual login functionality. This will ask the user for a username & password and either validate or invalidate the credentials they input. This will involve parsing the user's text file to find their username/password and checking if the file's information matches the current user input. Will likely cut some fat here by creating one master text file in which all information will be contained. The only reason all the text file's are individual to each user at the moment is simply because that was the easiest thing to get running quickly. I KNOW THIS IS NOT SECURE. Security is not the point right now.
