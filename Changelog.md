@@ -23,3 +23,5 @@ At this point the filesystem seems to be doing everything it needs to. Next up i
 
 # 11/30/21
 Login function now exists in some form. It can currently read a file and "login" a user if the submitted username/password match what is on file. Still need to write this in such a way that it will loop asking you for username/password if submitted info is incorrect, probably up to 5 times each. There's a decent chance I end up redoing this function entirely as I don't really like how I did this, but it'll work for now.
+***
+With the creation of the login function, I've removed the GetFileContents function as it was mainly for testing purposes and now serves no real purpose.
