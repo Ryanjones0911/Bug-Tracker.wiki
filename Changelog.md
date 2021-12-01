@@ -25,3 +25,14 @@ At this point the filesystem seems to be doing everything it needs to. Next up i
 Login function now exists in some form. It can currently read a file and "login" a user if the submitted username/password match what is on file. Still need to write this in such a way that it will loop asking you for username/password if submitted info is incorrect, probably up to 5 times each. There's a decent chance I end up redoing this function entirely as I don't really like how I did this, but it'll work for now.
 ***
 With the creation of the login function, I've removed the GetFileContents function as it was mainly for testing purposes and now serves no real purpose.
+
+# 12/1/21
+A few things were done today, none of them major. 
+
+* I moved some functions into different classes that I felt were a better fit for what they do, just for organizational purposes. 
+* The current main loop of the program will now repeat continuously until the user expressly tells it to close
+* Added a proper "quit" function to initial menu selection. In future I may want to have this work from anywhere in the program, but for now it exists 
+  like this.
+* General cleanup & tidying of code structure
+
+Most immediate need now is to refine the Login function. At present it will log a user in if the correct user/pass are given but it does not properly handle incorrect inputs. Once that's working as it needs to the next object could be to make a way to let a user change their username/password. Although it may be a better idea to save this for a later date and start building the main functionality of what this app is supposed to be, instead of adding account management features for accounts that don't really exist yet. 
