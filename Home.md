@@ -1,1 +1,1 @@
-Welcome to the Bug-Tracker wiki!
+All current content can be found in the Changelog dropdown to the right
